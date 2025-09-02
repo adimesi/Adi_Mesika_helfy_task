@@ -1,4 +1,4 @@
-task-manager/
+
 # Task Manager
 
 ## Setup & Installation
@@ -50,8 +50,4 @@ task-manager/
 - `DELETE /api/tasks/:id` — Delete task
 - `PATCH /api/tasks/:id/toggle` — Toggle task completion status
 
-## Notes
-- Backend: Node.js/Express, in-memory storage
-- Frontend: React (Create React App)
-- No authentication
-- Time spent: Backend ~2h, Frontend ~3h, Docs ~30m
+
