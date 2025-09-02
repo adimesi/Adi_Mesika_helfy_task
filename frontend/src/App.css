@@ -1,0 +1,56 @@
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin-right: 10px;
+  max-width: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f6fa;
+}
+
+.App {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 2rem 1rem 2.5rem;
+  background: #fff;
+  border-radius: 0;
+  box-shadow: none;
+  text-align: center;
+  max-width: 100%;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #333;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.filter-form-container,
+.form-container,
+.tasklist-container {
+  margin-bottom: 1.5rem;
+  display: flex;
+  
+  justify-content: center;
+}
+
+@media (max-width: 700px) {
+  body {
+    align-items: flex-start;
+  }
+  .App {
+    width: 100vw;
+    margin-top: 1rem;
+    padding: 1rem 0.3rem 1.5rem;
+    border-radius: 0;
+  }
+}
